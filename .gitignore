@@ -7,6 +7,9 @@ obj/
 PunctGuard.log
 PunctGuard.selftest.txt
 
+# 本机实际配置（含开机自启等每台机器不同的状态），仓库只保留模板
+PunctGuard.ini
+
 # 系统 / 编辑器
 Thumbs.db
 desktop.ini

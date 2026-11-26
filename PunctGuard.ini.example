@@ -1,5 +1,7 @@
 # ============================================================
-#  PunctGuard 配置（改完在托盘图标上点『重新加载配置』即可生效）
+#  PunctGuard 默认配置模板
+#  首次运行 PunctGuard.exe 时，若同目录没有 PunctGuard.ini，
+#  会自动按这个模板生成一份。改完在托盘图标上点『重新加载配置』即可生效。
 # ============================================================
 
 # 总开关：1 启用 / 0 停用
@@ -8,6 +10,8 @@ Enabled=1
 # 生效的进程（逗号分隔，.exe 可写可不写）
 #   devenv.exe = Visual Studio 2026
 #   UV4.exe    = Keil uVision 5 (MDK-ARM)
+#   Code.exe   = VS Code
+#   Code - Insiders.exe = VS Code Insiders
 Processes=devenv.exe,UV4.exe,Code.exe,Code - Insiders.exe
 
 # 输出中文标点要按住的修饰键：
@@ -21,7 +25,7 @@ Processes=devenv.exe,UV4.exe,Code.exe,Code - Insiders.exe
 Modifier=RCtrl
 
 # 开机自动启动：1 是 / 0 否
-# 仓库里默认给 0，需要的话在托盘菜单里勾选，或自己改成 1
+# 默认 0：装上就偷偷加开机自启不合适，需要的话在托盘菜单里勾
 StartWithWindows=0
 
 # 输入法正在组字（选拼音候选）时不干预：1 是 / 0 否

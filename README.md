@@ -54,12 +54,12 @@
 | 文件 | 作用 |
 | --- | --- |
 | `src\PunctGuard.cs` | 全部源码，单文件，约 1400 行 |
-| `PunctGuard.ini` | 默认配置；删掉它程序会按内置默认值重新生成 |
+| `PunctGuard.ini.example` | 默认配置模板。首次运行 exe 时自动按它生成 `PunctGuard.ini` |
 | `build.cmd` | 编译脚本，用系统自带 `csc.exe`，不需要 VS SDK 或 .NET SDK |
 | `docs\preview.svg` | README 顶部的效果示意图 |
 | `LICENSE` | MIT |
 | `PunctGuard.exe` | **不在仓库里**。请到 [Releases](../../releases) 下载，或自己跑 `build.cmd` 编一个 |
-| `PunctGuard.log`、`PunctGuard.selftest.txt` | 运行时生成，已加入 `.gitignore` |
+| `PunctGuard.ini`、`PunctGuard.log`、`PunctGuard.selftest.txt` | 本机运行时生成，已加入 `.gitignore` |
 
 运行环境：Windows 10/11，只要有 .NET Framework 4.x（系统自带）。
 
