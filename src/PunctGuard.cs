@@ -390,7 +390,7 @@ namespace PunctGuard
     {
         public bool Enabled = true;
         public string Processes = "devenv.exe,UV4.exe,Code.exe,Code - Insiders.exe";
-        public string Modifier = "Ctrl";      // Ctrl | RCtrl | CtrlAlt | Alt | Shift | None
+        public string Modifier = "RCtrl";     // RCtrl | Ctrl | CtrlAlt | Alt | Shift | None
         public bool StartWithWindows = false;
         public bool SkipWhileComposing = true;
         public bool Log = false;
@@ -507,8 +507,8 @@ namespace PunctGuard
             sb.AppendLine("Processes=" + c.Processes);
             sb.AppendLine();
             sb.AppendLine("# 输出中文标点要按住的修饰键：");
-            sb.AppendLine("#   Ctrl     普通 Ctrl（默认）");
-            sb.AppendLine("#   RCtrl    只有右侧 Ctrl（左 Ctrl+] 等 VS 快捷键不受影响）");
+            sb.AppendLine("#   RCtrl    只有右侧 Ctrl（默认）。左 Ctrl 的快捷键完全不受影响");
+            sb.AppendLine("#   Ctrl     普通 Ctrl。会占用 Ctrl+]（VS）、Ctrl+/（VS Code 切换注释）等");
             sb.AppendLine("#   CtrlAlt  Ctrl+Alt");
             sb.AppendLine("#   Alt      Alt");
             sb.AppendLine("#   Shift    Shift");
